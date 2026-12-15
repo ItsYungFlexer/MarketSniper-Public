@@ -46,6 +46,12 @@ A Windows desktop terminal that calculates both indicators in a native engine on
 
 The terminal is in private testing and is not available for download or purchase yet.
 
+![MarketSniper Terminal: MarketSniper A on the price chart, MarketSniper B below, watchlist and confirmed signals on the right](docs/terminal-overview.png)
+
+![Liquidation calculator for an isolated position](docs/liquidation-calculator.png)
+
+*Previews of the terminal running with sample market data.*
+
 ## Roadmap
 
 - [x] Indicator research and historical validation
